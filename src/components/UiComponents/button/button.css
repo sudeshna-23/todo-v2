@@ -1,0 +1,46 @@
+.btn {
+    padding: 8px 11px;
+    border-radius: 6px;
+    font-weight: 500;
+    cursor: pointer;
+    border: none;
+}
+
+.btn-primary {
+    background: #2563eb;
+    color: white;
+}
+
+.btn-secondary {
+    background: #e5e7eb;
+    color: #111827;
+}
+
+.btn-danger {
+    background: #dc2626;
+    color: white;
+}
+
+/* .button {
+  padding: 10px;
+  border-radius: 5px;
+  border: #633617 1px solid;
+  background-color: #7a3d1a;
+  cursor: pointer;
+  color: white;
+} */
+
+.button-container {
+  display: flex;
+  gap: 5px;
+}
+
+.overlay-button {
+    position: absolute;
+    top: 30px;
+    right: 32px;
+    padding: 5px;
+    margin: 3px;
+    border: #633617 1px solid;
+    border-radius: 5px;
+}
